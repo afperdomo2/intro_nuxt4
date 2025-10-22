@@ -1,6 +1,4 @@
 <template>
-  <h1>Blogs</h1>
-
   <p>
     Es una ruta dinámica que captura todos los segmentos de la URL después de
     /blogs/.
