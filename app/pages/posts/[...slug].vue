@@ -1,4 +1,6 @@
 <template>
+  <NavBar />
+
   <h1>Posts</h1>
 
   <p>
