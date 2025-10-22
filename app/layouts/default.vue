@@ -4,5 +4,6 @@
 
     <NavBar />
     <slot />
+    <FooterBar />
   </div>
 </template>
